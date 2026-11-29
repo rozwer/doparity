@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f5ef"><title>Doparity｜ドパリティ 情報濾過器</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e95826'/%3E%3Cpath d='M8 10h24l-4 5H12zm6 9h12l-3 5h-6zm4 8h4v5h-4z' fill='white'/%3E%3C/svg%3E"></head>
+<body><div class="page"><header><a class="brand" href="#top" aria-label="Doparity 先頭へ"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>Doparity</a><span class="instrument">情報濾過器</span><span id="engine" class="engine">接続確認中</span></header>
+<main id="top">
+<div class="hero"><div class="intro"><h1>ドパリティ<span>。</span></h1><p>「脳が燃える純度」で、読むものを選ぶ。</p></div>
+<figure class="spectrum"><figcaption>純度スペクトル <small id="spectrum-count"></small></figcaption><canvas id="plot" aria-label="各素材の点数分布と80点の抽出線"></canvas></figure></div>
+<div class="workspace"><aside><h2>濾過する素材</h2><p class="help">興味のある素材集を選ぶ</p>
+<div id="presets"><button data-genre="生成AI">生成AI <span>15件</span></button><button data-genre="個人開発">個人開発 <span>15件</span></button><button data-genre="料理">料理 <span>15件</span></button></div>
+<details id="custom"><summary>自分のクリップを投入</summary><form id="input"><label for="genre">興味ジャンル</label><input id="genre" required maxlength="60" value="生成AI"><label for="clips">見出し｜要約・メモ</label><textarea id="clips" rows="5" required maxlength="24000" placeholder="1行に1件、またはRSS／AtomのXML。最大20件"></textarea><p class="help" id="input-help"></p><button class="primary" type="submit">濾過する</button></form></details>
+<section class="profile"><h2>好みの重み</h2><div id="weights"></div><small id="learn-count"></small></section></aside>
+<section class="results" aria-label="濾過結果"><div class="resulthead"><div><p class="batch" id="batch">素材を準備中</p><h2>特級結晶 <b id="high-count"></b></h2></div><span class="threshold">80点以上</span></div>
+<p role="status" id="status"></p><div id="high"></div><details id="noise"><summary id="noise-summary">隔離したノイズ</summary><div id="low"></div></details>
+<div class="export"><div><strong>結晶の採集記録</strong><small id="picked">最大3件を選択</small></div><button id="download" disabled>PNGを保存 ↓</button></div></section></div></main><footer><b>Doparity</b><span>知的ドーパミン純度計</span></footer></div><script type="module" src="/src/app.js"></script></body></html>
