@@ -6,7 +6,7 @@ import { demo, live, parseInput } from './rating.js';
 
 const dir = fileURLToPath(new URL('../dist/',import.meta.url));
 const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-const model = process.env.GEMINI_MODEL || 'gemini-3.8-flash';
+const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.woff':'font/woff','.svg':'image/svg+xml'};
 function json(res,status,data) {
   res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store'});
